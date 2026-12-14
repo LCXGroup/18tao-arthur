@@ -5,8 +5,8 @@ window.RSVP_CONFIG = {
   // Cole aqui a URL do App da Web do Apps Script (termina em /exec).
   // Enquanto estiver vazio, o site funciona em "modo demonstração"
   // (as respostas ficam só no aparelho de quem testou).
-  //API_URL: 'https://script.google.com/macros/s/AKfycbzczzqnZ5umoPqXaqR7ISnjHFhfyl6be-L0_rXM17mA8JGNnTIQ0XTgJpEuNVwe27rW/exec',
-  API_URL: '', //teste demonstração
+  API_URL: 'https://script.google.com/macros/s/AKfycbzczzqnZ5umoPqXaqR7ISnjHFhfyl6be-L0_rXM17mA8JGNnTIQ0XTgJpEuNVwe27rW/exec',
+  //API_URL: '', //teste demonstração
   // Opcional: seu WhatsApp com DDI e DDD, só números (ex.: '5543999998888').
   // Aparece como alternativa se algum convidado tiver problema para confirmar.
   WHATSAPP_LUCAS: '5543996627896',
