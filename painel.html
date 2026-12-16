@@ -120,7 +120,7 @@ h3{font-family:"Cinzel",serif;font-weight:600;font-size:14px;letter-spacing:.16e
   const CFG = window.RSVP_CONFIG || {};
   const API = (CFG.API_URL || '').trim();
   const DEMO = !API, DEMO_PIN = '1912';
-  const KEY = 'rsvp18taoArthur';
+  const KEY = 'rsvp18taoArthur_d20';
   const $ = s => document.querySelector(s);
   const ss = { get(k){ try{ return sessionStorage.getItem(k); }catch(e){ return null; } }, set(k,v){ try{ sessionStorage.setItem(k,v); }catch(e){} }, del(k){ try{ sessionStorage.removeItem(k); }catch(e){} } };
   const brl = v => v.toLocaleString('pt-BR', { style:'currency', currency:'BRL' });

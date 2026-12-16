@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>18tão do Arthur · Confirme sua presença</title>
-<meta name="description" content="Sábado, 19 de dezembro, 19h30 · Vulcano Lounge, Londrina. Confirme sua presença!">
+<meta name="description" content="Nova data: domingo, 20 de dezembro, 19h00 · Vulcano Lounge. Confirme sua presença!">
 <meta name="theme-color" content="#0e0c0a">
 <meta property="og:type" content="website">
 <meta property="og:title" content="18tão do Arthur 🎉">
-<meta property="og:description" content="Sábado, 19/12, às 19h30 · Vulcano Lounge. Toque para confirmar sua presença!">
-<!-- Depois de publicar, troque SEU-SITE pelo endereço real do site (veja o LEIA-ME) -->
-<meta property="og:image" content="https://18tao-arthur.netlify.app/og-image.jpg">
+<meta property="og:description" content="Nova data: domingo, 20/12, às 19h00 · Vulcano Lounge. Toque para confirmar sua presença!">
+<meta property="og:image" content="https://18tao-arthur.netlify.app/og-image-domingo.jpg">
+<meta property="og:url" content="https://18tao-arthur.netlify.app/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0c0a'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23dcb872'%3E18%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5/500.css">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource/cormorant-garamond@5/600.css">
@@ -65,6 +65,14 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
 .name{text-align:center;font-family:"Cinzel",serif;font-weight:600;font-size:26px;letter-spacing:.22em;text-indent:.22em;color:var(--cream);margin-top:4px}
 .calm{text-align:center;font-style:italic;font-weight:500;font-size:19px;color:var(--gold);margin-top:4px}
 .divider{display:flex;align-items:center;justify-content:center;gap:12px;margin:14px 0 12px}
+.divider.bday span{flex:1;max-width:56px;width:auto}
+.divider.bday b{font-family:"Cinzel",serif;font-weight:600;font-size:12px;letter-spacing:.14em;color:var(--gold);white-space:nowrap}
+.celebr{text-align:center;margin-top:18px;font-family:"Cinzel",serif;font-weight:600;font-size:12px;letter-spacing:.3em;text-indent:.3em;color:var(--gold)}
+.newdate{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 14px;padding:10px 14px;border-radius:14px;border:1px solid var(--gold);
+  background:linear-gradient(180deg,rgba(220,184,114,.22),rgba(220,184,114,.08));animation:ndGlow 2.6s ease-in-out infinite}
+.nd-tag{flex:none;padding:4px 9px;border-radius:999px;background:linear-gradient(180deg,#f6dfa4,#c39448);color:#1b130a;font-family:"Cinzel",serif;font-weight:600;font-size:11px;letter-spacing:.12em}
+.nd-txt{font-weight:600;font-size:19px;color:var(--cream)}
+@keyframes ndGlow{0%,100%{box-shadow:0 0 0 rgba(220,184,114,0)}50%{box-shadow:0 0 18px rgba(220,184,114,.35)}}
 .divider span{display:block;width:80px;height:1px;background:var(--line)}
 .divider i{display:block;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
 .msg{text-align:center;font-weight:500;font-size:20px;line-height:1.35;color:var(--text);padding:0 6px;text-wrap:balance}
@@ -74,7 +82,7 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
 .free .av{font-family:"Playball",cursive;font-size:38px;line-height:1.1;color:var(--gold)}
 .free .kids{font-style:italic;font-weight:500;font-size:17px;color:var(--text)}
 .num{font-family:"Cormorant Garamond",serif;font-weight:600;font-size:1.22em;letter-spacing:.02em;line-height:0}
-.date{margin-top:18px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
+.date{margin-top:8px;display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:12px}
 .date .side{text-align:center;padding:8px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);font-family:"Cinzel",serif;font-weight:600;font-size:15px;letter-spacing:.14em;color:var(--cream)}
 .date .side.time{font-family:"Cormorant Garamond",serif;font-size:21px;letter-spacing:.02em;padding:4px 0 5px}
 .date .day{font-weight:600;font-size:64px;line-height:.85;background:linear-gradient(172deg,#fff6d8 0%,#efd290 30%,#cf9f4f 60%,#f4dc9f 88%);-webkit-background-clip:text;background-clip:text;color:transparent}
@@ -203,6 +211,8 @@ footer a{color:var(--gold)}
 <div class="frame"></div>
 <main class="app">
 
+  <div class="newdate"><span class="nd-tag">NOVA DATA</span><span class="nd-txt">Domingo, 20/12, às 19h00</span></div>
+
   <div class="kicker">VOCÊ ESTÁ CONVIDADO</div>
 
   <!-- vulcão animado + Arthur -->
@@ -278,7 +288,7 @@ footer a{color:var(--gold)}
   <div class="name">DO ARTHUR</div>
   <div class="calm">keep calm, I’m finally 18</div>
 
-  <div class="divider"><span></span><i></i><span></span></div>
+  <div class="divider bday"><span></span><b>ANIVERSÁRIO · 19 DE DEZEMBRO</b><span></span></div>
   <p class="msg">Chegou a maioridade e quero comemorar com quem faz parte da minha história. Vem comer e brindar comigo: <em>você é meu convidado!</em></p>
 
   <div class="free">
@@ -287,10 +297,11 @@ footer a{color:var(--gold)}
     <div class="kids">+ espaço kids com monitor para os pequenos</div>
   </div>
 
+  <div class="celebr">COMEMORAÇÃO</div>
   <div class="date">
-    <div class="side">SÁBADO</div>
-    <div class="day">19</div>
-    <div class="side time">19h30</div>
+    <div class="side">DOMINGO</div>
+    <div class="day">20</div>
+    <div class="side time">19h00</div>
   </div>
   <div class="month">DEZEMBRO</div>
 
@@ -376,7 +387,7 @@ footer a{color:var(--gold)}
       <div class="ticket" id="ticket">
         <div class="tk-head"><span>INGRESSO</span><span>18TÃO DO ARTHUR</span></div>
         <div class="tk-name" id="tk-name">—</div>
-        <div class="tk-when">Sábado, 19/12 · 19h30 · Vulcano Lounge</div>
+        <div class="tk-when">Domingo, 20/12 · 19h00 · Vulcano Lounge</div>
         <div class="tk-cut"></div>
         <div class="tk-grid" id="tk-grid"></div>
         <div class="tk-total"><span>TOTAL</span><b id="tk-total">0</b></div>
@@ -393,7 +404,7 @@ footer a{color:var(--gold)}
 
       <div class="thanks" id="thanks">
         <h3 id="th-title">Obrigado!</h3>
-        <p>Sua presença vai deixar o meu 18tão ainda mais especial. Te espero no sábado!</p>
+        <p>Sua presença vai deixar o meu 18tão ainda mais especial. Te espero no domingo!</p>
         <div class="sig">— Arthur</div>
         <div class="row">
           <a class="btn ghost small" id="btn-cal" href="#" target="_blank" rel="noopener">SALVAR NA AGENDA</a>
@@ -412,7 +423,7 @@ footer a{color:var(--gold)}
     </div>
   </section>
 
-  <footer>Te espero no sábado! 🎉</footer>
+  <footer>Te espero no domingo! 🎉</footer>
 </main>
 <div class="demo" id="demo" hidden>MODO DEMONSTRAÇÃO</div>
 
@@ -423,9 +434,9 @@ footer a{color:var(--gold)}
   const CFG = window.RSVP_CONFIG || {};
   const API = (CFG.API_URL || '').trim();
   const DEMO = !API;
-  const PARTY = new Date('2026-12-19T19:30:00-03:00');
+  const PARTY = new Date('2026-12-20T19:30:00-03:00');
   const MAP_URL = (CFG.MAPS_URL || '').trim() || 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Vulcano Lounge, R. Juiz de Fora, 22, Londrina - PR');
-  const KEY = 'rsvp18taoArthur';
+  const KEY = 'rsvp18taoArthur_d20';   // nova chave: quem confirmou para sábado vê o formulário de novo
 
   const $ = s => document.querySelector(s);
   const $$ = s => Array.from(document.querySelectorAll(s));
@@ -590,14 +601,14 @@ footer a{color:var(--gold)}
   }
 
   /* ---------- agenda ---------- */
-  const EVT = { title:'18tão do Arthur', start:'20261219T223000Z', end:'20261220T020000Z',
+  const EVT = { title:'18tão do Arthur', start:'20261220T223000Z', end:'20261221T020000Z',
     loc:'Vulcano Lounge - R. Juiz de Fora, 22 - Londrina/PR', desc:'Pizza, porções, refri e chopp à vontade! 🎉' };
   $('#btn-cal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(EVT.title) +
     '&dates=' + EVT.start + '/' + EVT.end + '&location=' + encodeURIComponent(EVT.loc) + '&details=' + encodeURIComponent(EVT.desc);
   $('#btn-ics').addEventListener('click', () => {
     const esc = s => s.replace(/([,;\\])/g,'\\$1');
-    const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//18tao//PT-BR','BEGIN:VEVENT','UID:18tao-arthur-20261219@convite',
-      'DTSTAMP:20261213T000000Z','DTSTART:'+EVT.start,'DTEND:'+EVT.end,'SUMMARY:'+esc(EVT.title),'LOCATION:'+esc(EVT.loc),
+    const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//18tao//PT-BR','BEGIN:VEVENT','UID:18tao-arthur-20261219@convite','SEQUENCE:1',
+      'DTSTAMP:20261216T000000Z','DTSTART:'+EVT.start,'DTEND:'+EVT.end,'SUMMARY:'+esc(EVT.title),'LOCATION:'+esc(EVT.loc),
       'DESCRIPTION:'+esc(EVT.desc),'BEGIN:VALARM','TRIGGER:-PT3H','ACTION:DISPLAY','DESCRIPTION:18tão do Arthur hoje!','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
     const url = URL.createObjectURL(new Blob([ics], { type:'text/calendar;charset=utf-8' }));
     const a = document.createElement('a'); a.href = url; a.download = '18tao-do-arthur.ics'; document.body.appendChild(a); a.click(); a.remove();
