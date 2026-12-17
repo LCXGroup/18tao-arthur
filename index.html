@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>18tão do Arthur · Confirme sua presença</title>
-<meta name="description" content="Nova data: domingo, 20 de dezembro, 19h00 · Vulcano Lounge. Confirme sua presença!">
+<meta name="description" content="Nova data e horário: domingo, 20 de dezembro, 18h30 · Vulcano Lounge, Londrina. Confirme sua presença!">
 <meta name="theme-color" content="#0e0c0a">
 <meta property="og:type" content="website">
 <meta property="og:title" content="18tão do Arthur 🎉">
-<meta property="og:description" content="Nova data: domingo, 20/12, às 19h00 · Vulcano Lounge. Toque para confirmar sua presença!">
+<meta property="og:description" content="Nova data e horário: domingo, 20/12, às 18h30 · Vulcano Lounge. Toque para confirmar sua presença!">
 <meta property="og:image" content="https://18tao-arthur.netlify.app/og-image-domingo.jpg">
 <meta property="og:url" content="https://18tao-arthur.netlify.app/">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e0c0a'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-family='Georgia,serif' font-size='34' fill='%23dcb872'%3E18%3C/text%3E%3C/svg%3E">
@@ -68,10 +68,10 @@ body::before{content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
 .divider.bday span{flex:1;max-width:56px;width:auto}
 .divider.bday b{font-family:"Cinzel",serif;font-weight:600;font-size:12px;letter-spacing:.14em;color:var(--gold);white-space:nowrap}
 .celebr{text-align:center;margin-top:18px;font-family:"Cinzel",serif;font-weight:600;font-size:12px;letter-spacing:.3em;text-indent:.3em;color:var(--gold)}
-.newdate{display:flex;align-items:center;justify-content:center;gap:10px;margin:0 0 14px;padding:10px 14px;border-radius:14px;border:1px solid var(--gold);
+.newdate{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:6px 10px;text-align:center;margin:0 0 14px;padding:10px 14px;border-radius:14px;border:1px solid var(--gold);
   background:linear-gradient(180deg,rgba(220,184,114,.22),rgba(220,184,114,.08));animation:ndGlow 2.6s ease-in-out infinite}
 .nd-tag{flex:none;padding:4px 9px;border-radius:999px;background:linear-gradient(180deg,#f6dfa4,#c39448);color:#1b130a;font-family:"Cinzel",serif;font-weight:600;font-size:11px;letter-spacing:.12em}
-.nd-txt{font-weight:600;font-size:19px;color:var(--cream)}
+.nd-txt{font-weight:600;font-size:19px;color:var(--cream);white-space:nowrap}
 @keyframes ndGlow{0%,100%{box-shadow:0 0 0 rgba(220,184,114,0)}50%{box-shadow:0 0 18px rgba(220,184,114,.35)}}
 .divider span{display:block;width:80px;height:1px;background:var(--line)}
 .divider i{display:block;width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
@@ -122,6 +122,7 @@ textarea.t{min-height:84px;resize:vertical}
 input.t:focus,textarea.t:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(220,184,114,.15)}
 input.t::placeholder,textarea.t::placeholder{color:#7d7262;font-style:italic}
 .field{margin-bottom:14px}
+.hint{font-style:italic;font-size:15.5px;line-height:1.3;color:var(--muted);margin:-2px 4px 8px}
 .shake{animation:shake .45s}
 @keyframes shake{20%,60%{transform:translateX(-7px)}40%,80%{transform:translateX(7px)}}
 
@@ -211,7 +212,7 @@ footer a{color:var(--gold)}
 <div class="frame"></div>
 <main class="app">
 
-  <div class="newdate"><span class="nd-tag">NOVA DATA</span><span class="nd-txt">Domingo, 20/12, às 19h00</span></div>
+  <div class="newdate"><span class="nd-tag">NOVA DATA E HORÁRIO</span><span class="nd-txt">Domingo, 20/12, às 18h30</span></div>
 
   <div class="kicker">VOCÊ ESTÁ CONVIDADO</div>
 
@@ -301,7 +302,7 @@ footer a{color:var(--gold)}
   <div class="date">
     <div class="side">DOMINGO</div>
     <div class="day">20</div>
-    <div class="side time">19h00</div>
+    <div class="side time">18h30</div>
   </div>
   <div class="month">DEZEMBRO</div>
 
@@ -371,6 +372,7 @@ footer a{color:var(--gold)}
 
       <div class="field" style="margin-top:14px">
         <label class="f" for="msg">RECADO PARA O ARTHUR (OPCIONAL)</label>
+        <p class="hint">Os recados vão ser impressos e entregues a ele na hora do parabéns 🎂</p>
         <textarea class="t" id="msg" maxlength="400" placeholder="Escreva um recadinho de parabéns…"></textarea>
       </div>
 
@@ -387,7 +389,7 @@ footer a{color:var(--gold)}
       <div class="ticket" id="ticket">
         <div class="tk-head"><span>INGRESSO</span><span>18TÃO DO ARTHUR</span></div>
         <div class="tk-name" id="tk-name">—</div>
-        <div class="tk-when">Domingo, 20/12 · 19h00 · Vulcano Lounge</div>
+        <div class="tk-when">Domingo, 20/12 · 18h30 · Vulcano Lounge</div>
         <div class="tk-cut"></div>
         <div class="tk-grid" id="tk-grid"></div>
         <div class="tk-total"><span>TOTAL</span><b id="tk-total">0</b></div>
@@ -416,6 +418,20 @@ footer a{color:var(--gold)}
     </div>
 
     <!-- não vai -->
+    <div class="step" data-step="nogo">
+      <h2>QUE PENA!</h2>
+      <p class="sub" id="ng-sub">Vamos sentir sua falta.</p>
+      <div class="field">
+        <label class="f" for="msg-no">DEIXE UM RECADO PARA O ARTHUR (OPCIONAL)</label>
+        <p class="hint">Mesmo de longe você participa: os recados vão ser impressos e entregues a ele na hora do parabéns 🎂</p>
+        <textarea class="t" id="msg-no" maxlength="400" placeholder="Escreva um recadinho de parabéns…"></textarea>
+      </div>
+      <div class="row">
+        <button class="btn ghost small" data-go="who">VOLTAR</button>
+        <button class="btn primary small" id="btn-send-no">ENVIAR</button>
+      </div>
+    </div>
+
     <div class="step" data-step="declined">
       <h2>QUE PENA!</h2>
       <p class="lead" id="dc-text">Obrigado por avisar. Vou sentir sua falta!</p>
@@ -434,7 +450,7 @@ footer a{color:var(--gold)}
   const CFG = window.RSVP_CONFIG || {};
   const API = (CFG.API_URL || '').trim();
   const DEMO = !API;
-  const PARTY = new Date('2026-12-20T19:30:00-03:00');
+  const PARTY = new Date('2026-12-20T18:30:00-03:00');
   const MAP_URL = (CFG.MAPS_URL || '').trim() || 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent('Vulcano Lounge, R. Juiz de Fora, 22, Londrina - PR');
   const KEY = 'rsvp18taoArthur_d20';   // nova chave: quem confirmou para sábado vê o formulário de novo
 
@@ -527,7 +543,12 @@ footer a{color:var(--gold)}
     renderCounters(k);
   }));
 
-  function firstName(n){ return (n || '').trim().split(/\s+/)[0] || ''; }
+  const TITLES = ['tia','tio','vó','vô','vovó','vovô','avó','avô','dona','seu','prima','primo','madrinha','padrinho','dr','dr.','dra','dra.'];
+  function firstName(n){
+    const w = (n || '').trim().split(/\s+/).filter(Boolean);
+    if (!w.length) return '';
+    return (w.length > 1 && TITLES.includes(w[0].toLowerCase())) ? w[0] + ' ' + w[1] : w[0];
+  }
 
   function readWho(){
     st.name = $('#name').value.replace(/\s+/g,' ').trim();
@@ -601,13 +622,13 @@ footer a{color:var(--gold)}
   }
 
   /* ---------- agenda ---------- */
-  const EVT = { title:'18tão do Arthur', start:'20261220T223000Z', end:'20261221T020000Z',
+  const EVT = { title:'18tão do Arthur', start:'20261220T213000Z', end:'20261221T020000Z',
     loc:'Vulcano Lounge - R. Juiz de Fora, 22 - Londrina/PR', desc:'Pizza, porções, refri e chopp à vontade! 🎉' };
   $('#btn-cal').href = 'https://calendar.google.com/calendar/render?action=TEMPLATE&text=' + encodeURIComponent(EVT.title) +
     '&dates=' + EVT.start + '/' + EVT.end + '&location=' + encodeURIComponent(EVT.loc) + '&details=' + encodeURIComponent(EVT.desc);
   $('#btn-ics').addEventListener('click', () => {
     const esc = s => s.replace(/([,;\\])/g,'\\$1');
-    const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//18tao//PT-BR','BEGIN:VEVENT','UID:18tao-arthur-20261219@convite','SEQUENCE:1',
+    const ics = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//18tao//PT-BR','BEGIN:VEVENT','UID:18tao-arthur-20261219@convite','SEQUENCE:3',
       'DTSTAMP:20261216T000000Z','DTSTART:'+EVT.start,'DTEND:'+EVT.end,'SUMMARY:'+esc(EVT.title),'LOCATION:'+esc(EVT.loc),
       'DESCRIPTION:'+esc(EVT.desc),'BEGIN:VALARM','TRIGGER:-PT3H','ACTION:DISPLAY','DESCRIPTION:18tão do Arthur hoje!','END:VALARM','END:VEVENT','END:VCALENDAR'].join('\r\n');
     const url = URL.createObjectURL(new Blob([ics], { type:'text/calendar;charset=utf-8' }));
@@ -654,12 +675,20 @@ footer a{color:var(--gold)}
 
   $('#btn-yes').addEventListener('click', () => { if (!readWho()) return; st.going = true; renderCounters(); go('party'); });
 
-  $('#btn-no').addEventListener('click', async e => {
+  $('#btn-no').addEventListener('click', () => {
     if (!readWho()) return;
+    $('#ng-sub').textContent = 'Vamos sentir sua falta' + (firstName(st.name) ? ', ' + firstName(st.name) : '') + '.';
+    $('#msg-no').value = st.message || '';
+    go('nogo');
+  });
+
+  $('#btn-send-no').addEventListener('click', async e => {
     st.going = false;
+    st.message = $('#msg-no').value.trim();
     const btn = e.currentTarget; setLoading(btn, true, 'ENVIANDO…');
     try { await send(); remember(); setLoading(btn, false);
-      $('#dc-text').textContent = 'Obrigado por avisar' + (firstName(st.name) ? ', ' + firstName(st.name) : '') + '. Vou sentir sua falta!';
+      $('#dc-text').textContent = 'Obrigado por avisar' + (firstName(st.name) ? ', ' + firstName(st.name) : '') + '. ' +
+        (st.message ? 'Seu recado vai chegar até o Arthur na hora do parabéns 💛' : 'Vamos sentir sua falta! 💛');
       go('declined');
     } catch(err){ setLoading(btn, false); alert('Não consegui enviar agora. Verifique a internet e tente de novo.'); }
   });
